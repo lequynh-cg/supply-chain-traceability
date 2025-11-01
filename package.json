@@ -1,0 +1,31 @@
+{
+  "name": "supply-chain-traceability",
+  "version": "1.0.0",
+  "description": "Decentralized Supply Chain Traceability Platform on Celo - Farm-to-Market tracking with quality verification",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.cjs --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.cjs --network celoSepolia",
+    "deploy:mainnet": "hardhat run scripts/deploy.cjs --network celo",
+    "verify": "hardhat verify --network celoSepolia"
+  },
+  "keywords": [
+    "celo",
+    "blockchain",
+    "supply-chain",
+    "traceability",
+    "farm-to-market",
+    "hardhat"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@openzeppelin/contracts": "^5.4.0",
+    "dotenv": "^17.2.3",
+    "hardhat": "^2.22.0"
+  }
+}
